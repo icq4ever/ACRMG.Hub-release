@@ -18,7 +18,7 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - **Installing is faster** when you have stages with variants, such as a reverse. Every install checks all your installed stages, and that check now takes seconds where it took up to a minute for each of those. It still checks the same things.
 - Problems with the app now go to [its own issues page](https://github.com/icq4ever/ACRMG.Hub-release/issues). The terms of use say so too.
 
-## [0.1.5-beta] - 2026-12-30
+## 0.1.5-beta - 2026-12-30
 
 ### Added
 
@@ -45,14 +45,14 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - When the hub's limit of new locations a day is reached, the app now says so in your language.
 - When a location is blocked on the hub, the app says so in your language.
 
-## [0.1.4-beta] - 2026-12-30
+## 0.1.4-beta - 2026-12-30
 
 ### Fixed
 
 - On some PCs the globe and the maps did not appear.
 - When a PC cannot draw the map for another reason, the app tells you why. Cards and List work without it.
 
-## [0.1.3-beta] - 2026-12-30
+## 0.1.3-beta - 2026-12-30
 
 ### Added
 
@@ -82,6 +82,3 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 The first beta, for testers.
 
 [0.1.6-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.6-beta
-[0.1.5-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.5-beta
-[0.1.4-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.4-beta
-[0.1.3-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.3-beta
