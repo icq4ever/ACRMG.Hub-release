@@ -11,19 +11,19 @@ These terms apply to the ACRMG Hub app for Windows, to the website hub.acrmg.com
 
 ## 2. When you install a stage
 
-- Each stage pack belongs to its author, and the hub shows its licence. What you may do with the pack is what that licence says.
-- A pack for supporters is for your personal use only: do not pass it on. When its author opens it to everyone, the licence shown for it from then on applies.
+- Each .acrmgpack file belongs to its author, and the hub shows its licence. What you may do with the file is what that licence says.
+- An .acrmgpack file for supporters is for your personal use only: do not pass it on. When its author opens it to everyone, the licence shown for it from then on applies.
 - The app builds the stage on your PC with your own copy of the game. Never pass on the game files this makes (.pak, .ucas and .utoc): they hold the game's own content.
 - When you publish a video, a stream or pictures of a stage, give the credits listed in the stage's CREDITS.md.
 
-## 3. When you register a stage pack
+## 3. When you register an .acrmgpack file
 
 - Register only stages you made, or that you have the right to share in this way. Following the licences of everything in them is your responsibility.
 - Name all authors correctly, and keep the credits and the attribution of the open data.
 - If your stage is based on another person's, keep to its licence. Do not offer it to supporters only unless that person agrees.
-- The pack file stays on your own storage. The link must lead to exactly the file you registered, without harmful content, and you look after that link.
-- You allow the hub to show the pack's details and pictures, and to pass on its link, for as long as the pack is registered. Your rights in the stage stay with you.
-- You decide whether a pack is for everyone or for supporters only, and you can take it off the hub at any time. Copies that others already have are not removed, and the licence they were given with stays valid for them.
+- The .acrmgpack file stays on your own storage. The link must lead to exactly the file you registered, without harmful content, and you look after that link.
+- You allow the hub to show the file's details and pictures, and to pass on its link, for as long as the file is registered. Your rights in the stage stay with you.
+- You decide whether an .acrmgpack file is for everyone or for supporters only, and you can take it off the hub at any time. Copies that others already have are not removed, and the licence they were given with stays valid for them.
 
 ## 4. Ratings and comments
 
@@ -31,7 +31,7 @@ Rate stages honestly and with one account only. Do not post comments that are in
 
 ## 5. What we may remove
 
-We may take down a pack or a comment, block a signing key or close an account when these terms or the law are broken, when somebody's rights are infringed, or when the hub or its users are at risk. If a pack on the hub infringes your rights, or if you think we were wrong to remove something, tell us at <https://github.com/icq4ever/ACRMapGenerator/issues>. What you write there is public.
+We may take down an .acrmgpack file or a comment, block a signing key or close an account when these terms or the law are broken, when somebody's rights are infringed, or when the hub or its users are at risk. If an .acrmgpack file on the hub infringes your rights, or if you think we were wrong to remove something, tell us at <https://github.com/icq4ever/ACRMapGenerator/issues>. What you write there is public.
 
 ## 6. Supporter stages and licence keys
 
@@ -45,7 +45,7 @@ We may take down a pack or a comment, block a signing key or close an account wh
 
 ## 7. Your account and your data
 
-You need an account only to register packs, to rate stages and to install supporter stages. You sign in through Steam, and you can delete the account in the app at any time. What the hub stores, and why, is described at <https://hub.acrmg.com/en/privacy>.
+You need an account only to register .acrmgpack files, to rate stages and to install supporter stages. You sign in through Steam, and you can delete the account in the app at any time. What the hub stores, and why, is described at <https://hub.acrmg.com/en/privacy>.
 
 ## 8. The game
 
@@ -54,7 +54,7 @@ ACRMG Hub is an independent project. It is not made, endorsed or supported by th
 ## 9. No warranty
 
 - The app and the hub are free and are provided "as is", without warranty of any kind. The hub may change, be interrupted or be closed.
-- Stage packs come from their authors. We do not check every pack, and we do not promise that a stage works, is accurate or stays available. Stages are for the game only: do not use them as a guide to real roads.
+- .acrmgpack files come from their authors. We do not check every file, and we do not promise that a stage works, is accurate or stays available. Stages are for the game only: do not use them as a guide to real roads.
 - To the extent the law allows, we are not liable for damage from using the app, the hub or a stage. This does not limit liability that the law does not let us exclude, such as for intent or gross negligence, or the rights you have as a consumer.
 
 ## 10. Changes and languages

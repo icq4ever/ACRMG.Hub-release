@@ -36,8 +36,8 @@ Get-FileHash .\ACRMGHub-<version>-windows-x64-setup.exe
 The full [terms of use](TERMS.md) apply. This is only a summary:
 
 - The app is free. Do not sell it, pass on a changed version of it or offer it for download elsewhere; link to the releases page instead.
-- Each stage pack belongs to its author. What you may do with it is what its licence says.
-- Packs for supporters are for your personal use only.
+- Each `.acrmgpack` file belongs to its author. What you may do with it is what its licence says.
+- `.acrmgpack` files for supporters are for your personal use only.
 - Never pass on the game files the app makes (`.pak`, `.ucas`, `.utoc`): they hold the game's own content.
 - The app, the hub and the stages come without warranty.
 
