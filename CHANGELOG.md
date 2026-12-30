@@ -11,6 +11,10 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - **Living spectators:** the spectators beside the road move and can be heard, as on the game's own stages. For stages exported with ACRMG 0.14.0-beta or later, unless their maker turned it off. Stages from older files keep their still spectators.
 
+### Changed
+
+- Problems with the app now go to [its own issues page](https://github.com/icq4ever/ACRMG.Hub-release/issues). The terms of use say so too.
+
 ## [0.1.5-beta] - 2026-12-30
 
 ### Added

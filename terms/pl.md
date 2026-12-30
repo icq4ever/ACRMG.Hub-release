@@ -32,7 +32,7 @@ Oceniaj odcinki uczciwie i tylko z jednego konta. Nie publikuj komentarzy obraź
 
 ## 5. Co możemy usunąć
 
-Możemy usunąć plik .acrmgpack lub komentarz, zablokować klucz podpisu albo zamknąć konto, gdy naruszono te warunki lub prawo, gdy naruszono czyjeś prawa albo gdy hub lub jego użytkownicy są zagrożeni. Jeśli plik .acrmgpack w hubie narusza twoje prawa lub jeśli uważasz, że coś usunęliśmy niesłusznie, napisz do nas na <https://github.com/icq4ever/ACRMapGenerator/issues>. To, co tam napiszesz, jest publiczne.
+Możemy usunąć plik .acrmgpack lub komentarz, zablokować klucz podpisu albo zamknąć konto, gdy naruszono te warunki lub prawo, gdy naruszono czyjeś prawa albo gdy hub lub jego użytkownicy są zagrożeni. Jeśli plik .acrmgpack w hubie narusza twoje prawa lub jeśli uważasz, że coś usunęliśmy niesłusznie, napisz do nas na <https://github.com/icq4ever/ACRMG.Hub-release/issues>. To, co tam napiszesz, jest publiczne.
 
 ## 6. Odcinki dla wspierających i klucze licencyjne
 

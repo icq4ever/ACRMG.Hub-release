@@ -47,7 +47,9 @@ The open-source software in the app keeps its own licences. They are in the app 
 
 ## Problems and requests
 
-Please [open an issue at ACR Map Generator](https://github.com/icq4ever/ACRMapGenerator/issues). Issues are public: do not post your licence key or email address there.
+Please [open an issue here](https://github.com/icq4ever/ACRMG.Hub-release/issues). Issues are public: do not post your licence key or email address there.
+
+Problems with the app that makes stages go to [ACR Map Generator's issues](https://github.com/icq4ever/ACRMapGenerator/issues).
 
 To make stages of your own, see [ACR Map Generator](https://github.com/icq4ever/ACRMapGenerator).
 

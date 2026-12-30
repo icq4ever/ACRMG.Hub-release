@@ -32,7 +32,7 @@ Bewerte Prüfungen ehrlich und nur mit einem einzigen Konto. Veröffentliche kei
 
 ## 5. Was wir entfernen dürfen
 
-Wir dürfen eine .acrmgpack-Datei oder einen Kommentar entfernen, einen Signaturschlüssel sperren oder ein Konto schließen, wenn gegen diese Bedingungen oder das Gesetz verstoßen wird, wenn Rechte anderer verletzt werden oder wenn der Hub oder seine Nutzer gefährdet sind. Wenn eine .acrmgpack-Datei im Hub deine Rechte verletzt oder wenn du meinst, dass wir etwas zu Unrecht entfernt haben, teile es uns unter <https://github.com/icq4ever/ACRMapGenerator/issues> mit. Was du dort schreibst, ist öffentlich.
+Wir dürfen eine .acrmgpack-Datei oder einen Kommentar entfernen, einen Signaturschlüssel sperren oder ein Konto schließen, wenn gegen diese Bedingungen oder das Gesetz verstoßen wird, wenn Rechte anderer verletzt werden oder wenn der Hub oder seine Nutzer gefährdet sind. Wenn eine .acrmgpack-Datei im Hub deine Rechte verletzt oder wenn du meinst, dass wir etwas zu Unrecht entfernt haben, teile es uns unter <https://github.com/icq4ever/ACRMG.Hub-release/issues> mit. Was du dort schreibst, ist öffentlich.
 
 ## 6. Prüfungen für Unterstützer und Lizenzschlüssel
 

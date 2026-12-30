@@ -32,7 +32,7 @@ Valore los tramos con honestidad y con una sola cuenta. No publique comentarios 
 
 ## 5. Qué podemos retirar
 
-Podemos retirar un archivo .acrmgpack o un comentario, bloquear una clave de firma o cerrar una cuenta cuando se incumplan estas condiciones o la ley, cuando se vulneren los derechos de alguien o cuando el hub o sus usuarios estén en riesgo. Si un archivo .acrmgpack del hub vulnera sus derechos, o si cree que nos equivocamos al retirar algo, comuníquenoslo en <https://github.com/icq4ever/ACRMapGenerator/issues>. Lo que escriba allí es público.
+Podemos retirar un archivo .acrmgpack o un comentario, bloquear una clave de firma o cerrar una cuenta cuando se incumplan estas condiciones o la ley, cuando se vulneren los derechos de alguien o cuando el hub o sus usuarios estén en riesgo. Si un archivo .acrmgpack del hub vulnera sus derechos, o si cree que nos equivocamos al retirar algo, comuníquenoslo en <https://github.com/icq4ever/ACRMG.Hub-release/issues>. Lo que escriba allí es público.
 
 ## 6. Tramos para quienes apoyan ACRMG y claves de licencia
 

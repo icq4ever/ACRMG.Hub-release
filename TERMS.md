@@ -32,7 +32,7 @@ Rate stages honestly and with one account only. Do not post comments that are in
 
 ## 5. What we may remove
 
-We may take down an .acrmgpack file or a comment, block a signing key or close an account when these terms or the law are broken, when somebody's rights are infringed, or when the hub or its users are at risk. If an .acrmgpack file on the hub infringes your rights, or if you think we were wrong to remove something, tell us at <https://github.com/icq4ever/ACRMapGenerator/issues>. What you write there is public.
+We may take down an .acrmgpack file or a comment, block a signing key or close an account when these terms or the law are broken, when somebody's rights are infringed, or when the hub or its users are at risk. If an .acrmgpack file on the hub infringes your rights, or if you think we were wrong to remove something, tell us at <https://github.com/icq4ever/ACRMG.Hub-release/issues>. What you write there is public.
 
 ## 6. Supporter stages and licence keys
 

@@ -32,7 +32,7 @@ Notez les spéciales honnêtement et avec un seul compte. Ne publiez pas de comm
 
 ## 5. Ce que nous pouvons retirer
 
-Nous pouvons retirer un fichier .acrmgpack ou un commentaire, bloquer une clé de signature ou fermer un compte en cas de non-respect des présentes conditions ou de la loi, d’atteinte aux droits d’une personne, ou de risque pour le hub ou ses utilisateurs. Si un fichier .acrmgpack présent sur le hub porte atteinte à vos droits, ou si vous pensez que nous avons retiré quelque chose à tort, signalez-le-nous sur <https://github.com/icq4ever/ACRMapGenerator/issues>. Ce que vous y écrivez est public.
+Nous pouvons retirer un fichier .acrmgpack ou un commentaire, bloquer une clé de signature ou fermer un compte en cas de non-respect des présentes conditions ou de la loi, d’atteinte aux droits d’une personne, ou de risque pour le hub ou ses utilisateurs. Si un fichier .acrmgpack présent sur le hub porte atteinte à vos droits, ou si vous pensez que nous avons retiré quelque chose à tort, signalez-le-nous sur <https://github.com/icq4ever/ACRMG.Hub-release/issues>. Ce que vous y écrivez est public.
 
 ## 6. Spéciales pour les soutiens et clés de licence
 

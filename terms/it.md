@@ -32,7 +32,7 @@ Valuta le prove con onestà e con un solo account. Non pubblicare commenti offen
 
 ## 5. Che cosa possiamo rimuovere
 
-Possiamo rimuovere un file .acrmgpack o un commento, bloccare una chiave di firma o chiudere un account quando vengono violate queste condizioni o la legge, quando sono lesi i diritti di qualcuno o quando l’hub o i suoi utenti sono a rischio. Se un file .acrmgpack sull’hub viola i tuoi diritti, o se ritieni che abbiamo sbagliato a rimuovere qualcosa, segnalacelo su <https://github.com/icq4ever/ACRMapGenerator/issues>. Ciò che scrivi lì è pubblico.
+Possiamo rimuovere un file .acrmgpack o un commento, bloccare una chiave di firma o chiudere un account quando vengono violate queste condizioni o la legge, quando sono lesi i diritti di qualcuno o quando l’hub o i suoi utenti sono a rischio. Se un file .acrmgpack sull’hub viola i tuoi diritti, o se ritieni che abbiamo sbagliato a rimuovere qualcosa, segnalacelo su <https://github.com/icq4ever/ACRMG.Hub-release/issues>. Ciò che scrivi lì è pubblico.
 
 ## 6. Prove per i sostenitori e chiavi di licenza
 
