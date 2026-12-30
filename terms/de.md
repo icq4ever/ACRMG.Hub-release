@@ -11,19 +11,19 @@ Diese Bedingungen gelten für die App ACRMG Hub für Windows, für die Website h
 
 ## 2. Wenn du eine Prüfung installierst
 
-- Jedes Pack gehört seinem Ersteller, und der Hub zeigt die Lizenz des Packs an. Was du mit dem Pack tun darfst, ergibt sich aus dieser Lizenz.
-- Ein Pack für Unterstützer ist nur für deinen persönlichen Gebrauch bestimmt: Gib es nicht weiter. Wenn der Ersteller es für alle öffnet, gilt die Lizenz, die von da an dafür angezeigt wird.
+- Jede .acrmgpack-Datei gehört ihrem Ersteller, und der Hub zeigt die Lizenz der Datei an. Was du mit der Datei tun darfst, ergibt sich aus dieser Lizenz.
+- Eine .acrmgpack-Datei für Unterstützer ist nur für deinen persönlichen Gebrauch bestimmt: Gib sie nicht weiter. Wenn der Ersteller sie für alle öffnet, gilt die Lizenz, die von da an dafür angezeigt wird.
 - Die App baut die Prüfung auf deinem PC mit deiner eigenen Kopie des Spiels. Gib die dabei entstehenden Spieldateien (.pak, .ucas und .utoc) niemals weiter: Sie enthalten Inhalte des Spiels selbst.
 - Wenn du ein Video, einen Stream oder Bilder einer Prüfung veröffentlichst, gib die Quellenangaben an, die in der Datei CREDITS.md der Prüfung stehen.
 
-## 3. Wenn du ein Pack registrierst
+## 3. Wenn du eine .acrmgpack-Datei registrierst
 
 - Registriere nur Prüfungen, die du selbst gemacht hast oder die du auf diese Weise teilen darfst. Du bist dafür verantwortlich, die Lizenzen aller Inhalte darin einzuhalten.
 - Nenne alle Ersteller korrekt und lass die Quellenangaben und die Namensnennung der offenen Daten bestehen.
 - Wenn deine Prüfung auf der einer anderen Person beruht, halte dich an deren Lizenz. Biete sie nicht nur für Unterstützer an, es sei denn, diese Person ist einverstanden.
 - Die Packdatei bleibt in deinem eigenen Speicher. Der Link muss zu genau der Datei führen, die du registriert hast, und sie darf keine schädlichen Inhalte enthalten. Um diesen Link kümmerst du dich selbst.
-- Du erlaubst dem Hub, die Angaben und Bilder des Packs anzuzeigen und seinen Link weiterzugeben, solange das Pack registriert ist. Deine Rechte an der Prüfung bleiben bei dir.
-- Du entscheidest, ob ein Pack für alle oder nur für Unterstützer ist, und du kannst es jederzeit vom Hub nehmen. Kopien, die andere bereits haben, werden nicht entfernt, und die Lizenz, unter der sie sie erhalten haben, gilt für sie weiter.
+- Du erlaubst dem Hub, die Angaben und Bilder der Datei anzuzeigen und ihren Link weiterzugeben, solange die Datei registriert ist. Deine Rechte an der Prüfung bleiben bei dir.
+- Du entscheidest, ob eine .acrmgpack-Datei für alle oder nur für Unterstützer ist, und du kannst sie jederzeit vom Hub nehmen. Kopien, die andere bereits haben, werden nicht entfernt, und die Lizenz, unter der sie sie erhalten haben, gilt für sie weiter.
 
 ## 4. Bewertungen und Kommentare
 
@@ -31,7 +31,7 @@ Bewerte Prüfungen ehrlich und nur mit einem einzigen Konto. Veröffentliche kei
 
 ## 5. Was wir entfernen dürfen
 
-Wir dürfen ein Pack oder einen Kommentar entfernen, einen Signaturschlüssel sperren oder ein Konto schließen, wenn gegen diese Bedingungen oder das Gesetz verstoßen wird, wenn Rechte anderer verletzt werden oder wenn der Hub oder seine Nutzer gefährdet sind. Wenn ein Pack im Hub deine Rechte verletzt oder wenn du meinst, dass wir etwas zu Unrecht entfernt haben, teile es uns unter <https://github.com/icq4ever/ACRMapGenerator/issues> mit. Was du dort schreibst, ist öffentlich.
+Wir dürfen eine .acrmgpack-Datei oder einen Kommentar entfernen, einen Signaturschlüssel sperren oder ein Konto schließen, wenn gegen diese Bedingungen oder das Gesetz verstoßen wird, wenn Rechte anderer verletzt werden oder wenn der Hub oder seine Nutzer gefährdet sind. Wenn eine .acrmgpack-Datei im Hub deine Rechte verletzt oder wenn du meinst, dass wir etwas zu Unrecht entfernt haben, teile es uns unter <https://github.com/icq4ever/ACRMapGenerator/issues> mit. Was du dort schreibst, ist öffentlich.
 
 ## 6. Prüfungen für Unterstützer und Lizenzschlüssel
 
@@ -45,7 +45,7 @@ Wir dürfen ein Pack oder einen Kommentar entfernen, einen Signaturschlüssel sp
 
 ## 7. Dein Konto und deine Daten
 
-Ein Konto brauchst du nur, um Packs zu registrieren, Prüfungen zu bewerten und Prüfungen für Unterstützer zu installieren. Du meldest dich über Steam an und kannst das Konto jederzeit in der App löschen. Was der Hub speichert und warum, steht unter <https://hub.acrmg.com/de/privacy>.
+Ein Konto brauchst du nur, um .acrmgpack-Dateien zu registrieren, Prüfungen zu bewerten und Prüfungen für Unterstützer zu installieren. Du meldest dich über Steam an und kannst das Konto jederzeit in der App löschen. Was der Hub speichert und warum, steht unter <https://hub.acrmg.com/de/privacy>.
 
 ## 8. Das Spiel
 
@@ -54,7 +54,7 @@ ACRMG Hub ist ein unabhängiges Projekt. Es wird von den Entwicklern und dem Pub
 ## 9. Keine Gewährleistung
 
 - Die App und der Hub sind kostenlos und werden „wie besehen“ bereitgestellt, ohne jegliche Gewährleistung. Der Hub kann sich ändern, unterbrochen oder eingestellt werden.
-- Packs stammen von ihren Erstellern. Wir prüfen nicht jedes Pack und sichern nicht zu, dass eine Prüfung funktioniert, genau ist oder verfügbar bleibt. Die Prüfungen sind nur für das Spiel gedacht: Verwende sie nicht als Orientierung für echte Straßen.
+- .acrmgpack-Dateien stammen von ihren Erstellern. Wir prüfen nicht jede Datei und sichern nicht zu, dass eine Prüfung funktioniert, genau ist oder verfügbar bleibt. Die Prüfungen sind nur für das Spiel gedacht: Verwende sie nicht als Orientierung für echte Straßen.
 - Soweit gesetzlich zulässig, haften wir nicht für Schäden, die aus der Nutzung der App, des Hubs oder einer Prüfung entstehen. Dies beschränkt weder eine Haftung, die gesetzlich nicht ausgeschlossen werden kann, etwa für Vorsatz oder grobe Fahrlässigkeit, noch deine Rechte als Verbraucher.
 
 ## 10. Änderungen und Sprachen

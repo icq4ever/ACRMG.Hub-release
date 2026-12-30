@@ -11,19 +11,19 @@ Queste condizioni si applicano all’app ACRMG Hub per Windows, al sito web hub.
 
 ## 2. Quando installi una prova
 
-- Ogni pack di prove appartiene al suo autore e l’hub ne mostra la licenza. Con il pack puoi fare ciò che quella licenza prevede.
-- Un pack per i sostenitori è solo per il tuo uso personale: non passarlo ad altri. Quando il suo autore lo apre a tutti, si applica la licenza indicata per il pack da quel momento in poi.
+- Ogni file .acrmgpack appartiene al suo autore e l’hub ne mostra la licenza. Con il file .acrmgpack puoi fare ciò che quella licenza prevede.
+- Un file .acrmgpack per i sostenitori è solo per il tuo uso personale: non passarlo ad altri. Quando il suo autore lo apre a tutti, si applica la licenza indicata per il file .acrmgpack da quel momento in poi.
 - L’app crea la prova sul tuo PC con la tua copia del gioco. Non passare mai ad altri i file di gioco che ne risultano (.pak, .ucas e .utoc): contengono contenuti del gioco stesso.
 - Quando pubblichi un video, una diretta o immagini di una prova, riporta i crediti elencati nel file CREDITS.md della prova.
 
-## 3. Quando registri un pack di prove
+## 3. Quando registri un file .acrmgpack
 
 - Registra solo prove che hai creato tu o che hai il diritto di condividere in questo modo. Rispettare le licenze di tutto ciò che contengono è una tua responsabilità.
 - Indica correttamente tutti gli autori e mantieni i crediti e l’attribuzione dei dati aperti.
 - Se la tua prova si basa su quella di un’altra persona, rispettane la licenza. Non offrirla ai soli sostenitori senza il consenso di quella persona.
-- Il file del pack resta nel tuo spazio di archiviazione. Il link deve portare esattamente al file che hai registrato, senza contenuti dannosi, e sei tu a occuparti di quel link.
-- Autorizzi l’hub a mostrare i dettagli e le immagini del pack e a trasmetterne il link, per tutto il tempo in cui il pack è registrato. I diritti sulla prova restano tuoi.
-- Decidi tu se un pack è per tutti o solo per i sostenitori e puoi toglierlo dall’hub in qualsiasi momento. Le copie che altri hanno già non vengono rimosse, e la licenza con cui sono state fornite resta valida per loro.
+- Il file .acrmgpack resta nel tuo spazio di archiviazione. Il link deve portare esattamente al file che hai registrato, senza contenuti dannosi, e sei tu a occuparti di quel link.
+- Autorizzi l’hub a mostrare i dettagli e le immagini del file .acrmgpack e a trasmetterne il link, per tutto il tempo in cui il file .acrmgpack è registrato. I diritti sulla prova restano tuoi.
+- Decidi tu se un file .acrmgpack è per tutti o solo per i sostenitori e puoi toglierlo dall’hub in qualsiasi momento. Le copie che altri hanno già non vengono rimosse, e la licenza con cui sono state fornite resta valida per loro.
 
 ## 4. Valutazioni e commenti
 
@@ -31,7 +31,7 @@ Valuta le prove con onestà e con un solo account. Non pubblicare commenti offen
 
 ## 5. Che cosa possiamo rimuovere
 
-Possiamo rimuovere un pack o un commento, bloccare una chiave di firma o chiudere un account quando vengono violate queste condizioni o la legge, quando sono lesi i diritti di qualcuno o quando l’hub o i suoi utenti sono a rischio. Se un pack sull’hub viola i tuoi diritti, o se ritieni che abbiamo sbagliato a rimuovere qualcosa, segnalacelo su <https://github.com/icq4ever/ACRMapGenerator/issues>. Ciò che scrivi lì è pubblico.
+Possiamo rimuovere un file .acrmgpack o un commento, bloccare una chiave di firma o chiudere un account quando vengono violate queste condizioni o la legge, quando sono lesi i diritti di qualcuno o quando l’hub o i suoi utenti sono a rischio. Se un file .acrmgpack sull’hub viola i tuoi diritti, o se ritieni che abbiamo sbagliato a rimuovere qualcosa, segnalacelo su <https://github.com/icq4ever/ACRMapGenerator/issues>. Ciò che scrivi lì è pubblico.
 
 ## 6. Prove per i sostenitori e chiavi di licenza
 
@@ -45,7 +45,7 @@ Possiamo rimuovere un pack o un commento, bloccare una chiave di firma o chiuder
 
 ## 7. Il tuo account e i tuoi dati
 
-L’account ti serve solo per registrare pack, per valutare le prove e per installare le prove per i sostenitori. Accedi tramite Steam e puoi eliminare l’account nell’app in qualsiasi momento. Che cosa memorizza l’hub, e perché, è descritto su <https://hub.acrmg.com/it/privacy>.
+L’account ti serve solo per registrare file .acrmgpack, per valutare le prove e per installare le prove per i sostenitori. Accedi tramite Steam e puoi eliminare l’account nell’app in qualsiasi momento. Che cosa memorizza l’hub, e perché, è descritto su <https://hub.acrmg.com/it/privacy>.
 
 ## 8. Il gioco
 
@@ -54,7 +54,7 @@ ACRMG Hub è un progetto indipendente. Non è realizzato, approvato né supporta
 ## 9. Nessuna garanzia
 
 - L’app e l’hub sono gratuiti e sono forniti “così come sono”, senza garanzie di alcun tipo. L’hub può cambiare, essere interrotto o essere chiuso.
-- I pack di prove provengono dai loro autori. Non controlliamo ogni pack e non promettiamo che una prova funzioni, sia accurata o resti disponibile. Le prove sono solo per il gioco: non usarle come guida per le strade reali.
+- I file .acrmgpack provengono dai loro autori. Non controlliamo ogni file .acrmgpack e non promettiamo che una prova funzioni, sia accurata o resti disponibile. Le prove sono solo per il gioco: non usarle come guida per le strade reali.
 - Nella misura consentita dalla legge, non siamo responsabili dei danni derivanti dall’uso dell’app, dell’hub o di una prova. Ciò non limita la responsabilità che la legge non ci permette di escludere, come quella per dolo o colpa grave, né i diritti che hai come consumatore.
 
 ## 10. Modifiche e lingue

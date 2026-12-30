@@ -1,10 +1,10 @@
 # ACRMG Hub: downloads
 
-> **This repository is only for distributing the ACRMG Hub app.** It holds the Windows installers and the terms of use, not the app's source code. The "Source code" archives GitHub adds to each release contain only this page and the terms.
+> **This repository is only for distributing the ACRMG Hub app.** It holds the Windows installers and the terms of use, not the app's source code. The "Source code" archives GitHub adds to each release contain only this page, the changelog and the terms.
 
 **ACRMG Hub** is a free Windows app that finds, downloads and installs community-made stages for Assetto Corsa Rally.
 
-**[Download the installer](https://github.com/icq4ever/ACRMG.Hub-release/releases)** · [How to use it](https://hub.acrmg.com/en/guide) · [Terms of use](TERMS.md) · [Privacy](https://hub.acrmg.com/en/privacy)
+**[Download the installer](https://github.com/icq4ever/ACRMG.Hub-release/releases)** · [How to use it](https://hub.acrmg.com/en/guide) · [What is new](CHANGELOG.md) · [Terms of use](TERMS.md) · [Privacy](https://hub.acrmg.com/en/privacy)
 
 The app is in beta: expect rough edges.
 
@@ -18,7 +18,7 @@ The app is in beta: expect rough edges.
 ## Install
 
 1. Download `ACRMGHub-<version>-windows-x64-setup.exe` from the [releases page](https://github.com/icq4ever/ACRMG.Hub-release/releases). Do not take it from anywhere else.
-2. Run it, choose your language and accept the terms. No administrator rights are needed.
+2. Run it, choose your language and accept the terms. No administrator rights are needed. `.acrmgpack` files then open in the app with a double click.
 3. The installer is not signed yet, so Windows may warn you. If the file came from this page, click **More info**, then **Run anyway**.
 
 To check the file first, compare its SHA-256 with the one in the release notes:

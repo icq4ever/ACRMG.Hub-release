@@ -11,19 +11,19 @@ Estas condiciones se aplican a la aplicación ACRMG Hub para Windows, al sitio w
 
 ## 2. Cuando instala un tramo
 
-- Cada pack de tramos pertenece a su autor, y el hub muestra su licencia. Lo que usted puede hacer con el pack es lo que indica esa licencia.
-- Un pack para quienes apoyan ACRMG es solo para su uso personal: no lo facilite a otras personas. Cuando su autor lo abra a todos, se aplicará la licencia que se muestre para él a partir de ese momento.
+- Cada archivo .acrmgpack pertenece a su autor, y el hub muestra su licencia. Lo que usted puede hacer con el archivo .acrmgpack es lo que indica esa licencia.
+- Un archivo .acrmgpack para quienes apoyan ACRMG es solo para su uso personal: no lo facilite a otras personas. Cuando su autor lo abra a todos, se aplicará la licencia que se muestre para él a partir de ese momento.
 - La aplicación construye el tramo en su PC con su propia copia del juego. No facilite nunca a otras personas los archivos del juego que se generan así (.pak, .ucas y .utoc): contienen contenido del propio juego.
 - Cuando publique un vídeo, una retransmisión o imágenes de un tramo, incluya los créditos que figuran en el archivo CREDITS.md del tramo.
 
-## 3. Cuando registra un pack de tramos
+## 3. Cuando registra un archivo .acrmgpack
 
 - Registre únicamente tramos que haya hecho usted o que tenga derecho a compartir de esta forma. Cumplir las licencias de todo lo que contienen es responsabilidad suya.
 - Indique correctamente a todos los autores y conserve los créditos y la atribución de los datos abiertos.
 - Si su tramo se basa en el de otra persona, respete la licencia de ese tramo. No lo ofrezca solo para quienes apoyan ACRMG, salvo que esa persona esté de acuerdo.
-- El archivo del pack permanece en su propio almacenamiento. El enlace debe llevar exactamente al archivo que registró, sin contenido dañino, y usted se ocupa de mantener ese enlace.
-- Usted autoriza al hub a mostrar los detalles y las imágenes del pack y a facilitar su enlace mientras el pack esté registrado. Usted conserva sus derechos sobre el tramo.
-- Usted decide si un pack es para todos o solo para quienes apoyan ACRMG, y puede retirarlo del hub en cualquier momento. Las copias que otras personas ya tengan no se eliminan, y la licencia con la que las recibieron sigue siendo válida para ellas.
+- El archivo .acrmgpack permanece en su propio almacenamiento. El enlace debe llevar exactamente al archivo que registró, sin contenido dañino, y usted se ocupa de mantener ese enlace.
+- Usted autoriza al hub a mostrar los detalles y las imágenes del archivo .acrmgpack y a facilitar su enlace mientras el archivo .acrmgpack esté registrado. Usted conserva sus derechos sobre el tramo.
+- Usted decide si un archivo .acrmgpack es para todos o solo para quienes apoyan ACRMG, y puede retirarlo del hub en cualquier momento. Las copias que otras personas ya tengan no se eliminan, y la licencia con la que las recibieron sigue siendo válida para ellas.
 
 ## 4. Valoraciones y comentarios
 
@@ -31,7 +31,7 @@ Valore los tramos con honestidad y con una sola cuenta. No publique comentarios 
 
 ## 5. Qué podemos retirar
 
-Podemos retirar un pack o un comentario, bloquear una clave de firma o cerrar una cuenta cuando se incumplan estas condiciones o la ley, cuando se vulneren los derechos de alguien o cuando el hub o sus usuarios estén en riesgo. Si un pack del hub vulnera sus derechos, o si cree que nos equivocamos al retirar algo, comuníquenoslo en <https://github.com/icq4ever/ACRMapGenerator/issues>. Lo que escriba allí es público.
+Podemos retirar un archivo .acrmgpack o un comentario, bloquear una clave de firma o cerrar una cuenta cuando se incumplan estas condiciones o la ley, cuando se vulneren los derechos de alguien o cuando el hub o sus usuarios estén en riesgo. Si un archivo .acrmgpack del hub vulnera sus derechos, o si cree que nos equivocamos al retirar algo, comuníquenoslo en <https://github.com/icq4ever/ACRMapGenerator/issues>. Lo que escriba allí es público.
 
 ## 6. Tramos para quienes apoyan ACRMG y claves de licencia
 
@@ -45,7 +45,7 @@ Podemos retirar un pack o un comentario, bloquear una clave de firma o cerrar un
 
 ## 7. Su cuenta y sus datos
 
-Solo necesita una cuenta para registrar packs, valorar tramos e instalar los tramos para quienes apoyan ACRMG. La sesión se inicia a través de Steam, y puede eliminar la cuenta en la aplicación en cualquier momento. Qué datos guarda el hub, y por qué, se explica en <https://hub.acrmg.com/es/privacy>.
+Solo necesita una cuenta para registrar archivos .acrmgpack, valorar tramos e instalar los tramos para quienes apoyan ACRMG. La sesión se inicia a través de Steam, y puede eliminar la cuenta en la aplicación en cualquier momento. Qué datos guarda el hub, y por qué, se explica en <https://hub.acrmg.com/es/privacy>.
 
 ## 8. El juego
 
@@ -54,7 +54,7 @@ ACRMG Hub es un proyecto independiente. No ha sido creado por los desarrolladore
 ## 9. Ausencia de garantía
 
 - La aplicación y el hub son gratuitos y se ofrecen «tal cual», sin garantía de ningún tipo. El hub puede cambiar, interrumpirse o cerrarse.
-- Los packs de tramos proceden de sus autores. No comprobamos todos los packs ni prometemos que un tramo funcione, sea exacto o siga estando disponible. Los tramos son solo para el juego: no los utilice como guía para carreteras reales.
+- Los archivos .acrmgpack proceden de sus autores. No comprobamos todos los archivos .acrmgpack ni prometemos que un tramo funcione, sea exacto o siga estando disponible. Los tramos son solo para el juego: no los utilice como guía para carreteras reales.
 - En la medida en que la ley lo permita, no respondemos de los daños derivados del uso de la aplicación, del hub o de un tramo. Esto no limita la responsabilidad que la ley no nos permite excluir, como la derivada de dolo o culpa grave, ni los derechos que le corresponden como consumidor.
 
 ## 10. Cambios e idiomas

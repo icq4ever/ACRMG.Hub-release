@@ -11,19 +11,19 @@ Les présentes conditions s’appliquent à l’application ACRMG Hub pour Windo
 
 ## 2. Quand vous installez une spéciale
 
-- Chaque pack de spéciales appartient à son créateur, et le hub en affiche la licence. C’est cette licence qui définit ce que vous pouvez faire du pack.
-- Un pack réservé aux soutiens est destiné à votre seul usage personnel : ne le transmettez à personne. Lorsque son créateur l’ouvre à tous, la licence affichée pour ce pack à partir de ce moment s’applique.
+- Chaque fichier .acrmgpack appartient à son créateur, et le hub en affiche la licence. C’est cette licence qui définit ce que vous pouvez faire du fichier .acrmgpack.
+- Un fichier .acrmgpack réservé aux soutiens est destiné à votre seul usage personnel : ne le transmettez à personne. Lorsque son créateur l’ouvre à tous, la licence affichée pour ce fichier .acrmgpack à partir de ce moment s’applique.
 - L’application construit la spéciale sur votre PC avec votre propre copie du jeu. Ne transmettez jamais les fichiers de jeu ainsi créés (.pak, .ucas et .utoc) : ils renferment du contenu propre au jeu.
 - Lorsque vous publiez une vidéo, un stream ou des images d’une spéciale, mentionnez les crédits indiqués dans le fichier CREDITS.md de la spéciale.
 
-## 3. Quand vous enregistrez un pack de spéciales
+## 3. Quand vous enregistrez un fichier .acrmgpack
 
 - N’enregistrez que des spéciales que vous avez faites ou que vous avez le droit de partager de cette manière. Il vous appartient de respecter les licences de tout ce qu’elles contiennent.
 - Indiquez correctement tous les créateurs, et conservez les crédits ainsi que l’attribution des données ouvertes.
 - Si votre spéciale est basée sur celle d’une autre personne, respectez-en la licence. Ne la réservez pas aux soutiens sans l’accord de cette personne.
-- Le fichier du pack reste dans votre propre espace de stockage. Le lien doit mener exactement au fichier que vous avez enregistré, sans contenu nuisible, et c’est à vous de veiller sur ce lien.
-- Vous autorisez le hub à afficher les informations et les images du pack, et à transmettre son lien, aussi longtemps que le pack est enregistré. Vous conservez vos droits sur la spéciale.
-- Vous décidez si un pack est ouvert à tous ou réservé aux soutiens, et vous pouvez le retirer du hub à tout moment. Les copies que d’autres possèdent déjà ne sont pas supprimées, et la licence sous laquelle elles ont été fournies reste valable pour eux.
+- Le fichier .acrmgpack reste dans votre propre espace de stockage. Le lien doit mener exactement au fichier que vous avez enregistré, sans contenu nuisible, et c’est à vous de veiller sur ce lien.
+- Vous autorisez le hub à afficher les informations et les images du fichier .acrmgpack, et à transmettre son lien, aussi longtemps que le fichier .acrmgpack est enregistré. Vous conservez vos droits sur la spéciale.
+- Vous décidez si un fichier .acrmgpack est ouvert à tous ou réservé aux soutiens, et vous pouvez le retirer du hub à tout moment. Les copies que d’autres possèdent déjà ne sont pas supprimées, et la licence sous laquelle elles ont été fournies reste valable pour eux.
 
 ## 4. Notes et commentaires
 
@@ -31,7 +31,7 @@ Notez les spéciales honnêtement et avec un seul compte. Ne publiez pas de comm
 
 ## 5. Ce que nous pouvons retirer
 
-Nous pouvons retirer un pack ou un commentaire, bloquer une clé de signature ou fermer un compte en cas de non-respect des présentes conditions ou de la loi, d’atteinte aux droits d’une personne, ou de risque pour le hub ou ses utilisateurs. Si un pack présent sur le hub porte atteinte à vos droits, ou si vous pensez que nous avons retiré quelque chose à tort, signalez-le-nous sur <https://github.com/icq4ever/ACRMapGenerator/issues>. Ce que vous y écrivez est public.
+Nous pouvons retirer un fichier .acrmgpack ou un commentaire, bloquer une clé de signature ou fermer un compte en cas de non-respect des présentes conditions ou de la loi, d’atteinte aux droits d’une personne, ou de risque pour le hub ou ses utilisateurs. Si un fichier .acrmgpack présent sur le hub porte atteinte à vos droits, ou si vous pensez que nous avons retiré quelque chose à tort, signalez-le-nous sur <https://github.com/icq4ever/ACRMapGenerator/issues>. Ce que vous y écrivez est public.
 
 ## 6. Spéciales pour les soutiens et clés de licence
 
@@ -45,7 +45,7 @@ Nous pouvons retirer un pack ou un commentaire, bloquer une clé de signature ou
 
 ## 7. Votre compte et vos données
 
-Un compte n’est nécessaire que pour enregistrer des packs, noter des spéciales et installer les spéciales pour les soutiens. Vous vous connectez avec Steam, et vous pouvez supprimer le compte dans l’application à tout moment. Ce que le hub conserve, et pourquoi, est décrit sur <https://hub.acrmg.com/fr/privacy>.
+Un compte n’est nécessaire que pour enregistrer des fichiers .acrmgpack, noter des spéciales et installer les spéciales pour les soutiens. Vous vous connectez avec Steam, et vous pouvez supprimer le compte dans l’application à tout moment. Ce que le hub conserve, et pourquoi, est décrit sur <https://hub.acrmg.com/fr/privacy>.
 
 ## 8. Le jeu
 
@@ -54,7 +54,7 @@ ACRMG Hub est un projet indépendant. Il n’est ni réalisé, ni approuvé, ni 
 ## 9. Absence de garantie
 
 - L’application et le hub sont gratuits et fournis « en l’état », sans garantie d’aucune sorte. Le hub peut être modifié, interrompu ou fermé.
-- Les packs de spéciales proviennent de leurs créateurs. Nous ne vérifions pas tous les packs, et nous ne garantissons pas qu’une spéciale fonctionne, soit exacte ou reste disponible. Les spéciales sont uniquement destinées au jeu : ne vous en servez pas comme guide pour les routes réelles.
+- Les fichiers .acrmgpack proviennent de leurs créateurs. Nous ne vérifions pas tous les fichiers .acrmgpack, et nous ne garantissons pas qu’une spéciale fonctionne, soit exacte ou reste disponible. Les spéciales sont uniquement destinées au jeu : ne vous en servez pas comme guide pour les routes réelles.
 - Dans la mesure permise par la loi, nous ne sommes pas responsables des dommages résultant de l’utilisation de l’application, du hub ou d’une spéciale. Cela ne limite ni la responsabilité que la loi ne nous permet pas d’exclure, par exemple en cas de faute intentionnelle ou de faute lourde, ni vos droits en tant que consommateur.
 
 ## 10. Modifications et langues
