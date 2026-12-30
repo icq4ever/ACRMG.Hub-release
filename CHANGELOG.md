@@ -7,6 +7,12 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.1.7-beta] - 2026-12-31
+
+### Fixed
+
+- **Installing next to a launcher or mod manager that merges the stage mods' menus** (seen with an `AcrLauncherTables_9_P` file in the game) stopped with "registry build / verify failed: nothing was installed", when you had stages from ACRMG or the hub already. It installs now, and the other mods' stages stay in the menu.
+
 ## [0.1.6-beta] - 2026-12-31
 
 ### Added
@@ -81,4 +87,5 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 The first beta, for testers.
 
+[0.1.7-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.7-beta
 [0.1.6-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.6-beta
