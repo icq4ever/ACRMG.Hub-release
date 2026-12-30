@@ -5,7 +5,7 @@ What changed in ACRMG Hub, for the people who use it. The newest version is at t
 
 The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [0.1.6-beta] - 2026-12-30
 
 ### Added
 
@@ -74,6 +74,7 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 The first beta, for testers.
 
+[0.1.6-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.6-beta
 [0.1.5-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.5-beta
 [0.1.4-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.4-beta
 [0.1.3-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.3-beta
