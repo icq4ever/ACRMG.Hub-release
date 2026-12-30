@@ -19,7 +19,7 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 
 - "Pack" is now called what it is: the file is an **.acrmgpack file**, and what you share are **stages**. **My packs** is now **My stages**. The word was too easily mistaken for the game's `.pak` files. The files themselves have not changed.
-- **Sharing during the beta:** only approved stage makers can register new stages. To ask for approval, write to hub@acrmg.com. New versions of stages already on the hub need no approval.
+- **Sharing during the beta:** only approved stage makers can register new locations (sets of stages). To ask for approval, write to hub@acrmg.com. New versions of locations already on the hub need no approval.
 - **Terms of use:** they now name the approval above, and that a licence key comes with each payment of €5 or more on Ko-fi. They say ".acrmgpack file" in place of "pack".
 - The list uses the width of the window, with the same columns in Browse and Installed.
 - The cards beside the map are easier to read.

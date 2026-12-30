@@ -18,7 +18,7 @@ Estas condiciones se aplican a la aplicación ACRMG Hub para Windows, al sitio w
 
 ## 3. Cuando registra un archivo .acrmgpack
 
-- Durante la beta, el registro requiere aprobación, para que podamos vigilar la estabilidad del servidor y seguir mejorando la aplicación. Solo los creadores aprobados pueden registrar tramos nuevos; las versiones nuevas de tramos que ya están en el hub no necesitan aprobación. Para solicitar la aprobación, escriba a hub@acrmg.com.
+- Durante la beta, el registro requiere aprobación, para que podamos vigilar la estabilidad del servidor y seguir mejorando la aplicación. Solo los creadores aprobados pueden registrar lugares nuevos (conjuntos de tramos); las versiones nuevas de lugares que ya están en el hub no necesitan aprobación. Para solicitar la aprobación, escriba a hub@acrmg.com.
 - Registre únicamente tramos que haya hecho usted o que tenga derecho a compartir de esta forma. Cumplir las licencias de todo lo que contienen es responsabilidad suya.
 - Indique correctamente a todos los autores y conserve los créditos y la atribución de los datos abiertos.
 - Si su tramo se basa en el de otra persona, respete la licencia de ese tramo. No lo ofrezca solo para quienes apoyan ACRMG, salvo que esa persona esté de acuerdo.

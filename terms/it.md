@@ -18,7 +18,7 @@ Queste condizioni si applicano all’app ACRMG Hub per Windows, al sito web hub.
 
 ## 3. Quando registri un file .acrmgpack
 
-- Durante la beta la registrazione richiede un’approvazione, così possiamo controllare la stabilità del server e continuare a migliorare l’app. Solo i creatori approvati possono registrare nuove prove; le nuove versioni di prove già presenti sull’hub non richiedono approvazione. Per chiedere l’approvazione, scrivi a hub@acrmg.com.
+- Durante la beta la registrazione richiede un’approvazione, così possiamo controllare la stabilità del server e continuare a migliorare l’app. Solo i creatori approvati possono registrare nuovi luoghi (gruppi di prove); le nuove versioni di luoghi già presenti sull’hub non richiedono approvazione. Per chiedere l’approvazione, scrivi a hub@acrmg.com.
 - Registra solo prove che hai creato tu o che hai il diritto di condividere in questo modo. Rispettare le licenze di tutto ciò che contengono è una tua responsabilità.
 - Indica correttamente tutti gli autori e mantieni i crediti e l’attribuzione dei dati aperti.
 - Se la tua prova si basa su quella di un’altra persona, rispettane la licenza. Non offrirla ai soli sostenitori senza il consenso di quella persona.

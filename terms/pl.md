@@ -18,7 +18,7 @@ Te warunki dotyczą aplikacji ACRMG Hub dla systemu Windows, strony internetowej
 
 ## 3. Gdy rejestrujesz plik .acrmgpack
 
-- W czasie bety rejestracja wymaga zgody, abyśmy mogli obserwować stabilność serwera i dalej ulepszać aplikację. Nowe odcinki mogą rejestrować tylko twórcy, którzy otrzymali zgodę; nowe wersje odcinków, które są już w hubie, nie wymagają zgody. Aby poprosić o zgodę, napisz na adres hub@acrmg.com.
+- W czasie bety rejestracja wymaga zgody, abyśmy mogli obserwować stabilność serwera i dalej ulepszać aplikację. Nowe miejsca (zestawy odcinków) mogą rejestrować tylko twórcy, którzy otrzymali zgodę; nowe wersje miejsc, które są już w hubie, nie wymagają zgody. Aby poprosić o zgodę, napisz na adres hub@acrmg.com.
 - Rejestruj tylko odcinki, które są twoim dziełem lub które masz prawo w ten sposób udostępniać. Odpowiadasz za przestrzeganie licencji wszystkiego, co się w nich znajduje.
 - Podaj poprawnie wszystkich twórców i zachowaj informacje o autorach oraz oznaczenia źródeł otwartych danych.
 - Jeśli twój odcinek powstał na podstawie odcinka innej osoby, przestrzegaj jego licencji. Nie udostępniaj go tylko wspierającym, chyba że ta osoba się na to zgodzi.

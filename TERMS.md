@@ -18,7 +18,7 @@ These terms apply to the ACRMG Hub app for Windows, to the website hub.acrmg.com
 
 ## 3. When you register an .acrmgpack file
 
-- During the beta, registration is by approval, so that we can monitor the server's stability and keep improving the app. Only approved stage makers can register new stages; new versions of stages already on the hub need no approval. To ask for approval, write to hub@acrmg.com.
+- During the beta, registration is by approval, so that we can monitor the server's stability and keep improving the app. Only approved stage makers can register new locations (sets of stages); new versions of locations already on the hub need no approval. To ask for approval, write to hub@acrmg.com.
 - Register only stages you made, or that you have the right to share in this way. Following the licences of everything in them is your responsibility.
 - Name all authors correctly, and keep the credits and the attribution of the open data.
 - If your stage is based on another person's, keep to its licence. Do not offer it to supporters only unless that person agrees.

@@ -18,7 +18,7 @@ Les présentes conditions s’appliquent à l’application ACRMG Hub pour Windo
 
 ## 3. Quand vous enregistrez un fichier .acrmgpack
 
-- Pendant la bêta, l’enregistrement est soumis à autorisation, afin que nous puissions surveiller la stabilité du serveur et continuer à améliorer l’application. Seuls les créateurs autorisés peuvent enregistrer de nouvelles spéciales ; les nouvelles versions de spéciales déjà présentes sur le hub ne nécessitent pas d’autorisation. Pour demander l’autorisation, écrivez à hub@acrmg.com.
+- Pendant la bêta, l’enregistrement est soumis à autorisation, afin que nous puissions surveiller la stabilité du serveur et continuer à améliorer l’application. Seuls les créateurs autorisés peuvent enregistrer de nouveaux lieux (ensembles de spéciales) ; les nouvelles versions de lieux déjà présents sur le hub ne nécessitent pas d’autorisation. Pour demander l’autorisation, écrivez à hub@acrmg.com.
 - N’enregistrez que des spéciales que vous avez faites ou que vous avez le droit de partager de cette manière. Il vous appartient de respecter les licences de tout ce qu’elles contiennent.
 - Indiquez correctement tous les créateurs, et conservez les crédits ainsi que l’attribution des données ouvertes.
 - Si votre spéciale est basée sur celle d’une autre personne, respectez-en la licence. Ne la réservez pas aux soutiens sans l’accord de cette personne.

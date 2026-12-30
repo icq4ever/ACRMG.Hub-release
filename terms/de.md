@@ -18,7 +18,7 @@ Diese Bedingungen gelten für die App ACRMG Hub für Windows, für die Website h
 
 ## 3. Wenn du eine .acrmgpack-Datei registrierst
 
-- Während der Beta ist die Registrierung nur mit Freigabe möglich, damit wir die Stabilität des Servers beobachten und die App weiter verbessern können. Nur freigegebene Ersteller können neue Prüfungen registrieren; neue Versionen von Prüfungen, die schon auf dem Hub sind, brauchen keine Freigabe. Die Freigabe beantragst du per E-Mail an hub@acrmg.com.
+- Während der Beta ist die Registrierung nur mit Freigabe möglich, damit wir die Stabilität des Servers beobachten und die App weiter verbessern können. Nur freigegebene Ersteller können neue Orte (Gruppen von Prüfungen) registrieren; neue Versionen von Orten, die schon auf dem Hub sind, brauchen keine Freigabe. Die Freigabe beantragst du per E-Mail an hub@acrmg.com.
 - Registriere nur Prüfungen, die du selbst gemacht hast oder die du auf diese Weise teilen darfst. Du bist dafür verantwortlich, die Lizenzen aller Inhalte darin einzuhalten.
 - Nenne alle Ersteller korrekt und lass die Quellenangaben und die Namensnennung der offenen Daten bestehen.
 - Wenn deine Prüfung auf der einer anderen Person beruht, halte dich an deren Lizenz. Biete sie nicht nur für Unterstützer an, es sei denn, diese Person ist einverstanden.
