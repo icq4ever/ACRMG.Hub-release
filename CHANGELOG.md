@@ -22,6 +22,7 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The list uses the width of the window, with the same columns in Browse and Installed.
 - The cards beside the map are easier to read.
 - Your account shows until when your licence key is valid, or that it has no end date.
+- Sharing a stage is explained in three steps, with the setting your file needs so that others can download it.
 
 ### Fixed
 
