@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Making stages (ACR Map Generator)
+    url: https://github.com/icq4ever/ACRMapGenerator/issues
+    about: Problems and ideas about the app that makes stages go there.
+  - name: How to use ACRMG Hub
+    url: https://hub.acrmg.com/en/guide
+    about: Finding, installing and sharing stages, step by step.

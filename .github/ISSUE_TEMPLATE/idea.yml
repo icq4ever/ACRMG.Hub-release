@@ -1,0 +1,14 @@
+name: An idea
+description: Something ACRMG Hub could do better.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public. Do not post your licence key or email address here.**
+  - type: textarea
+    id: what
+    attributes:
+      label: What would help you, and why
+    validations:
+      required: true

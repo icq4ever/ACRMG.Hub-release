@@ -1,0 +1,49 @@
+name: Something went wrong
+description: The app showed an error, a stage did not install, or an installed stage is wrong in the game.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public. Do not post your licence key or email address here,** and check screenshots for them too.
+  - type: input
+    id: version
+    attributes:
+      label: ACRMG Hub version
+      description: At the top of the app, beside its name.
+      placeholder: "0.1.6-beta"
+    validations:
+      required: true
+  - type: input
+    id: stage
+    attributes:
+      label: Location and stage
+      description: If it is about one, as the hub shows them.
+      placeholder: "La Fauge, SS2"
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Finding stages (map, cards, list)
+        - Download
+        - Install or remove
+        - In the game
+        - Login and licence key
+        - Sharing my stages
+        - Other, or not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what happened instead. Screenshots welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: After a download, an install or a removal, click **Log** in the bar at the bottom of the app, then **Copy log**, and paste it here. Do it before you close the app, which clears it. Folder names in it can contain your Windows user name; replace it if you like.
+      render: text
