@@ -5,7 +5,7 @@ What changed in ACRMG Hub, for the people who use it. The newest version is at t
 
 The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [0.1.5-beta] - 2026-12-30
 
 ### Added
 
@@ -28,6 +28,7 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - A licence's last day was shown one day early in time zones behind UTC, such as those of the Americas.
 - When the hub's limit of new locations a day is reached, the app now says so in your language.
+- When a location is blocked on the hub, the app says so in your language.
 
 ## [0.1.4-beta] - 2026-12-30
 
@@ -65,6 +66,6 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 The first beta, for testers.
 
-[Unreleased]: https://github.com/icq4ever/ACRMG.Hub-release/releases
+[0.1.5-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.5-beta
 [0.1.4-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.4-beta
 [0.1.3-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.3-beta
