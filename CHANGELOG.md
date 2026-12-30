@@ -1,0 +1,69 @@
+# Changelog
+
+What changed in ACRMG Hub, for the people who use it. The newest version is at the top. The installers are on the
+[releases page](https://github.com/icq4ever/ACRMG.Hub-release/releases).
+
+The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [Unreleased]
+
+### Added
+
+- **Drive:** opens the game straight at an installed stage. Choose the variant, car, time and weather first. The button is on the cards, in the list and on a location's page.
+- **Recommended:** locations the hub recommends have a badge, and **Recommended only** shows just those.
+- **Supporter stages** can be filtered in Browse, and have a ribbon on the map.
+- **Credits:** one click copies a location's credits and licence, for the description of a video or stream.
+- **Refresh:** a button beside Map, Cards and List reads the hub again. The app also does so by itself while it is open, so new versions and changed names show without a restart.
+- The installer can put a shortcut on the desktop.
+
+### Changed
+
+- "Pack" is now called what it is: the file is an **.acrmgpack file**, and what you share are **stages**. **My packs** is now **My stages**. The word was too easily mistaken for the game's `.pak` files. The files themselves have not changed. The terms of use have the new word too; their meaning is the same.
+- The list uses the width of the window, with the same columns in Browse and Installed.
+- The cards beside the map are easier to read.
+- Your account shows until when your licence key is valid, or that it has no end date.
+
+### Fixed
+
+- A licence's last day was shown one day early in time zones behind UTC, such as those of the Americas.
+- When the hub's limit of new locations a day is reached, the app now says so in your language.
+
+## [0.1.4-beta] - 2026-12-30
+
+### Fixed
+
+- On some PCs the globe and the maps did not appear.
+- When a PC cannot draw the map for another reason, the app tells you why. Cards and List work without it.
+
+## [0.1.3-beta] - 2026-12-30
+
+### Added
+
+- **Ratings:** log in and rate a location you installed, with a comment if you like. The average is on the map, the cards and the list.
+- **Sorting** by rating, length or country.
+- The app tells you when a new version is out. Older versions do not.
+- The version is in the window's title.
+
+### Fixed
+
+- The elevation graph of reverse stages.
+
+## 0.1.2-beta - 2026-12-30
+
+### Changed
+
+- A licence key now belongs to your hub account. Enter it once; on another PC, just log in.
+
+## 0.1.1-beta - 2026-12-30
+
+### Added
+
+- For authors: a new version of a location that is on the hub already is shown as an update, with a button to register it.
+
+## 0.1.0-beta - 2026-12-30
+
+The first beta, for testers.
+
+[Unreleased]: https://github.com/icq4ever/ACRMG.Hub-release/releases
+[0.1.4-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.4-beta
+[0.1.3-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.3-beta
