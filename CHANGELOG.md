@@ -5,6 +5,12 @@ What changed in ACRMG Hub, for the people who use it. The newest version is at t
 
 The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+
+- **Installing is faster** when you have stages with variants, such as a reverse. Every install checks all your installed stages, and that check now takes seconds where it took up to a minute for each of those. It still checks the same things.
+
 ## [0.1.6-beta] - 2026-12-30
 
 ### Added
