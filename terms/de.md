@@ -18,10 +18,11 @@ Diese Bedingungen gelten für die App ACRMG Hub für Windows, für die Website h
 
 ## 3. Wenn du eine .acrmgpack-Datei registrierst
 
+- Während der Beta ist die Registrierung nur mit Freigabe möglich, damit wir die Stabilität des Servers beobachten und die App weiter verbessern können. Nur freigegebene Ersteller können neue Prüfungen registrieren; neue Versionen von Prüfungen, die schon auf dem Hub sind, brauchen keine Freigabe. Die Freigabe beantragst du per E-Mail an hub@acrmg.com.
 - Registriere nur Prüfungen, die du selbst gemacht hast oder die du auf diese Weise teilen darfst. Du bist dafür verantwortlich, die Lizenzen aller Inhalte darin einzuhalten.
 - Nenne alle Ersteller korrekt und lass die Quellenangaben und die Namensnennung der offenen Daten bestehen.
 - Wenn deine Prüfung auf der einer anderen Person beruht, halte dich an deren Lizenz. Biete sie nicht nur für Unterstützer an, es sei denn, diese Person ist einverstanden.
-- Die Packdatei bleibt in deinem eigenen Speicher. Der Link muss zu genau der Datei führen, die du registriert hast, und sie darf keine schädlichen Inhalte enthalten. Um diesen Link kümmerst du dich selbst.
+- Die .acrmgpack-Datei bleibt in deinem eigenen Speicher. Der Link muss zu genau der Datei führen, die du registriert hast, und sie darf keine schädlichen Inhalte enthalten. Um diesen Link kümmerst du dich selbst.
 - Du erlaubst dem Hub, die Angaben und Bilder der Datei anzuzeigen und ihren Link weiterzugeben, solange die Datei registriert ist. Deine Rechte an der Prüfung bleiben bei dir.
 - Du entscheidest, ob eine .acrmgpack-Datei für alle oder nur für Unterstützer ist, und du kannst sie jederzeit vom Hub nehmen. Kopien, die andere bereits haben, werden nicht entfernt, und die Lizenz, unter der sie sie erhalten haben, gilt für sie weiter.
 
@@ -36,7 +37,7 @@ Wir dürfen eine .acrmgpack-Datei oder einen Kommentar entfernen, einen Signatur
 ## 6. Prüfungen für Unterstützer und Lizenzschlüssel
 
 - Die Unterstützung von ACRMG ist freiwillig und finanziert die Entwicklung und die Server. Sie ist kein Kauf einer Prüfung, und die Ersteller der Prüfungen werden daraus nicht bezahlt.
-- Als Dank erhältst du für jede Zahlung über Ko-fi, unabhängig vom Betrag, einen Monat, in dem du mit einem einzigen Lizenzschlüssel alle Prüfungen für Unterstützer installieren kannst. Eine weitere Zahlung mit derselben E-Mail-Adresse verlängert denselben Schlüssel.
+- Als Dank erhältst du für jede Zahlung ab 5 € über Ko-fi einen Monat, in dem du mit einem einzigen Lizenzschlüssel alle Prüfungen für Unterstützer installieren kannst. Eine weitere Zahlung mit derselben E-Mail-Adresse verlängert denselben Schlüssel.
 - Nach diesem Monat bleiben die Prüfungen, die du installiert hast, erhalten. Du kannst sie mit demselben Schlüssel auch neu installieren und aktualisieren, solange ihr Ersteller sie noch anbietet.
 - Welche Prüfungen es für Unterstützer gibt, entscheiden ihre Ersteller, und das kann sich jederzeit ändern.
 - Der Schlüssel ist nur für dich bestimmt und gehört zu dem Hub-Konto, mit dem er zuerst verwendet wird. Du darfst ihn nicht teilen, veröffentlichen oder verkaufen. Ein geteilter Schlüssel kann gesperrt werden und öffnet dann nichts mehr.

@@ -18,6 +18,7 @@ Queste condizioni si applicano all’app ACRMG Hub per Windows, al sito web hub.
 
 ## 3. Quando registri un file .acrmgpack
 
+- Durante la beta la registrazione richiede un’approvazione, così possiamo controllare la stabilità del server e continuare a migliorare l’app. Solo i creatori approvati possono registrare nuove prove; le nuove versioni di prove già presenti sull’hub non richiedono approvazione. Per chiedere l’approvazione, scrivi a hub@acrmg.com.
 - Registra solo prove che hai creato tu o che hai il diritto di condividere in questo modo. Rispettare le licenze di tutto ciò che contengono è una tua responsabilità.
 - Indica correttamente tutti gli autori e mantieni i crediti e l’attribuzione dei dati aperti.
 - Se la tua prova si basa su quella di un’altra persona, rispettane la licenza. Non offrirla ai soli sostenitori senza il consenso di quella persona.
@@ -36,7 +37,7 @@ Possiamo rimuovere un file .acrmgpack o un commento, bloccare una chiave di firm
 ## 6. Prove per i sostenitori e chiavi di licenza
 
 - Sostenere ACRMG è una scelta volontaria e serve a pagarne lo sviluppo e i server. Non è l’acquisto di una prova, e gli autori delle prove non ne ricevono alcun compenso.
-- Come ringraziamento, ogni pagamento su Ko-fi, di qualsiasi importo, dà un mese in cui puoi installare tutte le prove per i sostenitori con una sola chiave di licenza. Un ulteriore pagamento dallo stesso indirizzo e-mail prolunga la stessa chiave.
+- Come ringraziamento, ogni pagamento di almeno 5 € su Ko-fi dà un mese in cui puoi installare tutte le prove per i sostenitori con una sola chiave di licenza. Un ulteriore pagamento dallo stesso indirizzo e-mail prolunga la stessa chiave.
 - Dopo quel mese, le prove che hai installato restano. Puoi anche reinstallarle e aggiornarle con la stessa chiave, finché il loro autore continua a offrirle.
 - Quali prove siano disponibili per i sostenitori dipende dai loro autori e può cambiare in qualsiasi momento.
 - La chiave è solo per te e appartiene al primo account dell’hub con cui viene usata. Non condividerla, non pubblicarla e non venderla; una chiave condivisa può essere bloccata, e in tal caso non apre più nulla.

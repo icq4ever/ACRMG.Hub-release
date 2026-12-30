@@ -18,6 +18,7 @@ Les présentes conditions s’appliquent à l’application ACRMG Hub pour Windo
 
 ## 3. Quand vous enregistrez un fichier .acrmgpack
 
+- Pendant la bêta, l’enregistrement est soumis à autorisation, afin que nous puissions surveiller la stabilité du serveur et continuer à améliorer l’application. Seuls les créateurs autorisés peuvent enregistrer de nouvelles spéciales ; les nouvelles versions de spéciales déjà présentes sur le hub ne nécessitent pas d’autorisation. Pour demander l’autorisation, écrivez à hub@acrmg.com.
 - N’enregistrez que des spéciales que vous avez faites ou que vous avez le droit de partager de cette manière. Il vous appartient de respecter les licences de tout ce qu’elles contiennent.
 - Indiquez correctement tous les créateurs, et conservez les crédits ainsi que l’attribution des données ouvertes.
 - Si votre spéciale est basée sur celle d’une autre personne, respectez-en la licence. Ne la réservez pas aux soutiens sans l’accord de cette personne.
@@ -36,7 +37,7 @@ Nous pouvons retirer un fichier .acrmgpack ou un commentaire, bloquer une clé d
 ## 6. Spéciales pour les soutiens et clés de licence
 
 - Soutenir ACRMG est un geste volontaire, qui finance son développement et ses serveurs. Il ne s’agit pas de l’achat d’une spéciale, et les créateurs des spéciales ne sont pas rémunérés sur ces sommes.
-- En remerciement, chaque paiement sur Ko-fi, quel que soit son montant, s’accompagne d’un mois pendant lequel vous pouvez installer toutes les spéciales pour les soutiens avec une seule clé de licence. Un nouveau paiement avec la même adresse e-mail prolonge la même clé.
+- En remerciement, chaque paiement de 5 € ou plus sur Ko-fi s’accompagne d’un mois pendant lequel vous pouvez installer toutes les spéciales pour les soutiens avec une seule clé de licence. Un nouveau paiement avec la même adresse e-mail prolonge la même clé.
 - Après ce mois, les spéciales que vous avez installées restent en place. Vous pouvez aussi les réinstaller et les mettre à jour avec la même clé, tant que leur créateur les propose encore.
 - Le choix des spéciales proposées aux soutiens appartient à leurs créateurs, et il peut changer à tout moment.
 - La clé est strictement personnelle et appartient au premier compte du hub avec lequel elle est utilisée. Ne la partagez pas, ne la publiez pas et ne la vendez pas : une clé partagée peut être bloquée, et n’ouvre alors plus rien.

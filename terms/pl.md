@@ -18,6 +18,7 @@ Te warunki dotyczą aplikacji ACRMG Hub dla systemu Windows, strony internetowej
 
 ## 3. Gdy rejestrujesz plik .acrmgpack
 
+- W czasie bety rejestracja wymaga zgody, abyśmy mogli obserwować stabilność serwera i dalej ulepszać aplikację. Nowe odcinki mogą rejestrować tylko twórcy, którzy otrzymali zgodę; nowe wersje odcinków, które są już w hubie, nie wymagają zgody. Aby poprosić o zgodę, napisz na adres hub@acrmg.com.
 - Rejestruj tylko odcinki, które są twoim dziełem lub które masz prawo w ten sposób udostępniać. Odpowiadasz za przestrzeganie licencji wszystkiego, co się w nich znajduje.
 - Podaj poprawnie wszystkich twórców i zachowaj informacje o autorach oraz oznaczenia źródeł otwartych danych.
 - Jeśli twój odcinek powstał na podstawie odcinka innej osoby, przestrzegaj jego licencji. Nie udostępniaj go tylko wspierającym, chyba że ta osoba się na to zgodzi.
@@ -36,7 +37,7 @@ Możemy usunąć plik .acrmgpack lub komentarz, zablokować klucz podpisu albo z
 ## 6. Odcinki dla wspierających i klucze licencyjne
 
 - Wspieranie ACRMG jest dobrowolne i służy pokryciu kosztów rozwoju oraz serwerów. Nie jest zakupem odcinka, a twórcy odcinków nie otrzymują z niego wynagrodzenia.
-- W podziękowaniu każda wpłata przez Ko-fi, niezależnie od kwoty, daje jeden miesiąc, w którym możesz instalować wszystkie odcinki dla wspierających za pomocą jednego klucza licencyjnego. Kolejna wpłata z tego samego adresu e-mail przedłuża ważność tego samego klucza.
+- W podziękowaniu każda wpłata w wysokości co najmniej 5 € przez Ko-fi daje jeden miesiąc, w którym możesz instalować wszystkie odcinki dla wspierających za pomocą jednego klucza licencyjnego. Kolejna wpłata z tego samego adresu e-mail przedłuża ważność tego samego klucza.
 - Po upływie tego miesiąca zainstalowane odcinki pozostają. Możesz je też ponownie instalować i aktualizować za pomocą tego samego klucza, dopóki ich twórca nadal je udostępnia.
 - O tym, jakie odcinki są dostępne dla wspierających, decydują ich twórcy i może się to w każdej chwili zmienić.
 - Klucz jest wyłącznie dla ciebie i należy do pierwszego konta w hubie, na którym zostanie użyty. Nie udostępniaj go, nie publikuj ani nie sprzedawaj; udostępniony klucz może zostać zablokowany i wtedy niczego już nie otwiera.

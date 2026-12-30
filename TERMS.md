@@ -18,6 +18,7 @@ These terms apply to the ACRMG Hub app for Windows, to the website hub.acrmg.com
 
 ## 3. When you register an .acrmgpack file
 
+- During the beta, registration is by approval, so that we can monitor the server's stability and keep improving the app. Only approved stage makers can register new stages; new versions of stages already on the hub need no approval. To ask for approval, write to hub@acrmg.com.
 - Register only stages you made, or that you have the right to share in this way. Following the licences of everything in them is your responsibility.
 - Name all authors correctly, and keep the credits and the attribution of the open data.
 - If your stage is based on another person's, keep to its licence. Do not offer it to supporters only unless that person agrees.
@@ -36,7 +37,7 @@ We may take down an .acrmgpack file or a comment, block a signing key or close a
 ## 6. Supporter stages and licence keys
 
 - Supporting ACRMG is voluntary and pays for its development and servers. It is not the purchase of a stage, and stage authors are not paid from it.
-- As thanks, each payment on Ko-fi, of any amount, comes with one month in which you can install all supporter stages with one licence key. A further payment from the same email address extends the same key.
+- As thanks, each payment of €5 or more on Ko-fi comes with one month in which you can install all supporter stages with one licence key. A further payment from the same email address extends the same key.
 - After that month, the stages you installed stay. You can also reinstall and update them with the same key, as long as their author still offers them.
 - Which stages there are for supporters is up to their authors, and it can change at any time.
 - The key is for you alone and belongs to the first hub account it is used with. Do not share, publish or sell it; a key that is shared can be blocked, and then opens nothing.

@@ -18,6 +18,7 @@ Estas condiciones se aplican a la aplicación ACRMG Hub para Windows, al sitio w
 
 ## 3. Cuando registra un archivo .acrmgpack
 
+- Durante la beta, el registro requiere aprobación, para que podamos vigilar la estabilidad del servidor y seguir mejorando la aplicación. Solo los creadores aprobados pueden registrar tramos nuevos; las versiones nuevas de tramos que ya están en el hub no necesitan aprobación. Para solicitar la aprobación, escriba a hub@acrmg.com.
 - Registre únicamente tramos que haya hecho usted o que tenga derecho a compartir de esta forma. Cumplir las licencias de todo lo que contienen es responsabilidad suya.
 - Indique correctamente a todos los autores y conserve los créditos y la atribución de los datos abiertos.
 - Si su tramo se basa en el de otra persona, respete la licencia de ese tramo. No lo ofrezca solo para quienes apoyan ACRMG, salvo que esa persona esté de acuerdo.
@@ -36,7 +37,7 @@ Podemos retirar un archivo .acrmgpack o un comentario, bloquear una clave de fir
 ## 6. Tramos para quienes apoyan ACRMG y claves de licencia
 
 - Apoyar ACRMG es voluntario y sirve para pagar su desarrollo y sus servidores. No constituye la compra de un tramo, y a los autores de los tramos no se les paga con ese dinero.
-- Como agradecimiento, cada pago en Ko-fi, de cualquier importe, incluye un mes en el que puede instalar todos los tramos para quienes apoyan ACRMG con una sola clave de licencia. Un nuevo pago desde la misma dirección de correo electrónico prolonga la misma clave.
+- Como agradecimiento, cada pago de 5 € o más en Ko-fi incluye un mes en el que puede instalar todos los tramos para quienes apoyan ACRMG con una sola clave de licencia. Un nuevo pago desde la misma dirección de correo electrónico prolonga la misma clave.
 - Pasado ese mes, los tramos que instaló se conservan. También puede volver a instalarlos y actualizarlos con la misma clave, mientras su autor los siga ofreciendo.
 - Qué tramos hay para quienes apoyan ACRMG lo deciden sus autores, y puede cambiar en cualquier momento.
 - La clave es exclusivamente para usted y pertenece a la primera cuenta del hub con la que se usa. No la comparta, publique ni venda; una clave compartida puede ser bloqueada, y entonces ya no abre nada.
