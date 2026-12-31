@@ -7,6 +7,12 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.1.9-beta] - 2026-12-31
+
+### Fixed
+
+- **Installing stopped with "the level's actor list is not in its data"** on some stages with many spectators. The stages were right, the spectators' voices were written in the wrong place. Install such a stage again.
+
 ## [0.1.8-beta] - 2026-12-31
 
 ### Fixed
@@ -94,6 +100,7 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 The first beta, for testers.
 
+[0.1.9-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.9-beta
 [0.1.8-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.8-beta
 [0.1.7-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.7-beta
 [0.1.6-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.6-beta
