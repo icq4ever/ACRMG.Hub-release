@@ -7,6 +7,13 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.1.8-beta] - 2026-12-31
+
+### Fixed
+
+- **Installing stopped with "distance calls became a row"** on stages with many crests, jumps or other calls without a corner. The stages were right, the check after the build was not.
+- **Stages on La Réunion** have France's flag in the game's menu, and the sky of their own time zone.
+
 ## [0.1.7-beta] - 2026-12-31
 
 ### Fixed
@@ -87,5 +94,6 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 The first beta, for testers.
 
+[0.1.8-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.8-beta
 [0.1.7-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.7-beta
 [0.1.6-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.6-beta
