@@ -7,6 +7,22 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.1.10-beta] - 2027-01-02
+
+### Added
+
+- **Downloads and installs can be paused.** When a serious problem is found in a stage or in a version of this app, the hub can stop new downloads and installs, and the app shows why. Stages you have installed are not touched.
+- **The app tells the hub its own version number**, so that an unsafe version can be asked to update.
+
+### Fixed
+
+- **Stages made by others are safer to open.** Names are only ever shown as text, and the window stays on the app's own page.
+- **Stages no longer go out of the game** when you choose another work folder.
+- **Cancel while installing or removing a stage** no longer leaves the game and the app out of step.
+- **Other mods:** a stage mod with `[ ]` in its file name no longer stops the install, and rally plates from other mods stay on the cars.
+- **When some of the game's files cannot be extracted**, the install stops there and says what to check.
+- **The marks of a location stay in line.** The supporters' sign is at the left of a card, and the others are at its right. In the list it has a column of its own.
+
 ## [0.1.9-beta] - 2026-12-31
 
 ### Fixed
@@ -100,6 +116,7 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 The first beta, for testers.
 
+[0.1.10-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.10-beta
 [0.1.9-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.9-beta
 [0.1.8-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.8-beta
 [0.1.7-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.7-beta
