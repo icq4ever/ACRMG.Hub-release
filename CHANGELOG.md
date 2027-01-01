@@ -7,6 +7,12 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.1.11-beta] - 2027-01-02
+
+### Fixed
+
+- **Installing stopped with "Could not find file ... T_RallyWales.uasset"** on stages of a location with a logo of its own but no tile picture of its own. Install such a stage again.
+
 ## [0.1.10-beta] - 2027-01-02
 
 ### Added
@@ -116,6 +122,7 @@ The layout follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 The first beta, for testers.
 
+[0.1.11-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.11-beta
 [0.1.10-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.10-beta
 [0.1.9-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.9-beta
 [0.1.8-beta]: https://github.com/icq4ever/ACRMG.Hub-release/releases/tag/v0.1.8-beta
